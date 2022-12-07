@@ -1,0 +1,39 @@
+Please feel free to add your papers on this list.
+
+- [A System for General In-Hand Object Re-Orientation, CoRL'21 Best Paper](https://arxiv.org/abs/2111.03043)
+    - Tags: Dexterous manipulation in robotics, end-to-end training from point cloud to action
+- [4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks, CVPR'19](https://github.com/chrischoy/SpatioTemporalSegmentation)
+    - Tags: Semantic Segmentation, Spatio Temporal Perception
+- [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, arXiv'20](https://github.com/96lives/ssen)
+    - Tags: Instance Segmentation, Metric Learning
+- [Learning multiview 3D point cloud registration, CVPR'20](https://arxiv.org/abs/2001.05119)
+    - Tags: 3D Registration, Multi-view reconstruction
+- [Fully Convolutional Geometric Features, ICCV'19](https://github.com/chrischoy/FCGF)
+    - Tags: registration, representation learning, metric learning
+- [PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding, ECCV'20 spotlight](https://arxiv.org/abs/2007.10985)
+    - Tags: Unsupervised learning, segmentation, detection, registration
+- [Deep Global Registration, CVPR'20 oral](https://node1.chrischoy.org/data/publications/dgr/DGR.pdf)
+    - Tags: 3D reconstruction, registration, high-dimensional convnet
+- [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
+    - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
+- [Generative Sparse Detection Networks for 3D Single-shot Object Detection, ECCV'20 spotlight](https://arxiv.org/pdf/2006.12356.pdf)
+    - Tags: Generative Networks, Single-shot detection, 3D YOLO
+- [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
+    - Tags: Scene Recognition, Multi-task 
+- [Sparse Auxiliary Networks for Unified Monocular Depth Prediction and Completion, CVPR'21](https://arxiv.org/abs/2103.16690)
+    - Tags: Monocular depth prediction, Monocular depth prediction
+- [Sparse Neighbourhood Consensus Networks, ECCV'20](https://www.di.ens.fr/willow/research/sparse-ncnet/)
+    - Tags: Image matching, 4D ConvNet
+- [Deep FusionNet for Point Cloud Semantic Segmentation, ECCV'20](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690630.pdf)
+    - Tags: Point Cloud Segmentation
+- [SparsePipe: Parallel Deep Learning for 3D Point Clouds, HIPC'20](https://bestsonny.github.io/resources/hipc.pdf)
+    - Tags: Sparse DNN, 3D point clouds, Distributed Training, Model Parallelism
+- [Learning to Generate 3D Shapes with Generative Cellular Automata, ICLR'21](https://openreview.net/forum?id=rABUmU3ulQh)
+    - Tags: Cellular Automata, Generative Model, Shape Generation, Probabilistic Completion
+- [Hindsight is 20/20: Leveraging Past Traversals to Aid 3D Perception, ICLR'22](https://openreview.net/pdf?id=qsZoGvFiJn1)
+    - Tags: 3D detection with historical context
+- [Sparse Convolutional Neural Networks for Medical Image Analysis](https://www.techrxiv.org/articles/preprint/Sparse_Convolutional_Neural_Networks_for_Medical_Image_Analysis/19137518)
+    - Tags: Skull Reconstruction, Shape Completion, Shape Refinement, Super-resolution, Medical Image Segmentation
+- [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks](https://arxiv.org/pdf/2212.02854.pdf)
+    - Tags: Computed Tomography, Medical Image Segmentation, Cancer Research, Tumour Segmentation
+    
